@@ -10,6 +10,7 @@ and shipping an interactive Streamlit dashboard.
 See `ARCHITECTURE.md` for the full breakdown of each layer.
 
 ## Project structure
+```
 startup-funding-dashboard/
 ├── data/
 │   ├── raw/              # original Kaggle CSV goes here
@@ -28,6 +29,7 @@ startup-funding-dashboard/
 ├── requirements.txt
 ├── .env.example
 └── ARCHITECTURE.md
+```
 
 ## Setup
 
