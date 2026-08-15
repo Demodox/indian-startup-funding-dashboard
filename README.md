@@ -4,7 +4,7 @@ An end-to-end analytics project on Indian startup funding data (2020–2024): lo
 data into PostgreSQL, writing SQL analysis (window functions, CTEs, outlier detection),
 and shipping an interactive Streamlit dashboard.
 
-**Live demo:** 
+**Live demo:** https://india-vc-deal-flow.streamlit.app/
 
 ## Architecture
 See `ARCHITECTURE.md` for the full breakdown of each layer.
